@@ -1,0 +1,5 @@
+[
+  {"id": "q1", "label": "Why are you interested in this role?", "type": "textarea", "required": true, "limit": "1000 chars"},
+  {"id": "q2", "label": "Will you now or in the future require sponsorship?", "type": "select", "required": true, "options": ["Yes", "No"]},
+  {"id": "q3", "label": "How did you hear about us?", "type": "text", "required": false}
+]

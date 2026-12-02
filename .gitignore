@@ -1,0 +1,25 @@
+# Personal data never goes in this repo. It lives in a separate, private data folder.
+cv.md
+voice-dna.md
+config/profile.yml
+config/portals.yml
+portals.yml
+modes/_profile.md
+modes/_brief.md
+data/
+reports/
+output/
+jds/
+cover-letters/
+archive/
+batch/
+pipeline/cards/
+pipeline/*.json
+resume-tex/base*.tex
+resume-tex/*.pdf
+resume-tex/*.png
+resume-tex/out/
+*.pdf
+.env
+__pycache__/
+.ruff_cache/
